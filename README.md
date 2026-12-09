@@ -27,9 +27,25 @@ To implement HASH ALGORITHM
 
 
 ## Program:
+printf("Enter the message: ");
+fgets(message, sizeof(message), stdin);
+
+SHA256((unsigned char*)message, strlen(message), hash);
+
+printf("Hash Value: ");
+
+for(i = 0; i < SHA256_DIGEST_LENGTH; i++)
+    printf("%02x", hash[i]);
+
+printf("\n");
+
+return 0;
+
 
 
 ## Output:
+<img width="2138" height="736" alt="image" src="https://github.com/user-attachments/assets/3171c551-518c-4d95-a499-5ec35704158d" />
+
 
 ## Result:
 The program is executed successfully.
